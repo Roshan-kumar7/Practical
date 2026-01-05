@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q18 Cookies</title>
+</head>
+<body>
+
+<h2>Cookies Example</h2>
+
+<button onclick="setCookie()">Set Cookie</button>
+<button onclick="getCookie()">Get Cookie</button>
+
+<p id="out"></p>
+
+<script>
+function setCookie() {
+    document.cookie = "username=Alex; expires=Fri, 31 Dec 2026 12:00:00 UTC";
+    alert("Cookie Set");
+}
+
+function getCookie() {
+    document.getElementById("out").innerHTML = document.cookie;
+}
+</script>
+
+</body>
+</html>

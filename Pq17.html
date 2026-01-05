@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q17 Built-in Objects</title>
+</head>
+<body>
+
+<h2>Date and Math Object</h2>
+
+<button onclick="show()">Show</button>
+<p id="res"></p>
+
+<script>
+function show() {
+    var d = new Date();
+    var m = Math.sqrt(25);
+
+    document.getElementById("res").innerHTML =
+        "Current Date: " + d + "<br>" +
+        "Square root of 25: " + m;
+}
+</script>
+
+</body>
+</html>

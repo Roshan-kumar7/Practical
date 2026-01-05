@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q13 Function & Scope</title>
+</head>
+<body>
+
+<h2>JavaScript Function and Scope</h2>
+<button onclick="show()">Click Me</button>
+<p id="res"></p>
+
+<script>
+var a = 10;   // global variable
+
+function show() {
+    let b = 20;   // block scope
+    const c = 30; // constant
+
+    document.getElementById("res").innerHTML =
+        "var = " + a + "<br>" +
+        "let = " + b + "<br>" +
+        "const = " + c;
+}
+</script>
+
+</body>
+</html>

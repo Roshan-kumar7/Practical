@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q19 JSON</title>
+</head>
+<body>
+
+<h2>JSON Example</h2>
+
+<button onclick="show()">Show Data</button>
+<p id="data"></p>
+
+<script>
+function show() {
+    var student = {
+        name: "Rahul",
+        age: 20,
+        course: "BCA"
+    };
+
+    document.getElementById("data").innerHTML =
+        student.name + " - " + student.course;
+}
+</script>
+
+</body>
+</html>

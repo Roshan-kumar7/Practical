@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Q16 JavaScript Events</title>
+</head>
+<body>
+
+<h2>JavaScript Events</h2>
+
+<button onclick="clickEvent()">Click Me</button>
+<p id="click"></p>
+
+<br><br>
+
+<p onmouseover="mouseEvent()" id="mouse">
+    Move mouse over this text
+</p>
+
+<script>
+function clickEvent() {
+    document.getElementById("click").innerHTML = "Button Clicked!";
+}
+
+function mouseEvent() {
+    document.getElementById("mouse").innerHTML = "Mouse Over Event Triggered!";
+}
+</script>
+
+</body>
+</html>
